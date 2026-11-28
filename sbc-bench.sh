@@ -534,6 +534,7 @@ GetARMCore() {
 	41/d8e:Neoverse-N3
 	41/d8f:Cortex-A320
 	41/d90:C1-Premium
+	41/d96:C2-Ultra
 	42:Broadcom
 	42/00f:Broadcom Brahma B15
 	42/100:Broadcom Brahma B53
@@ -565,10 +566,12 @@ GetARMCore() {
 	48/d05:HiSilicon-d05
 	48/d06:HiSilicon-HIP12
 	48/d23:HiSilicon-d23
+	48/d24:HiSilicon-d24
 	48/d40:HiSilicon-A76
 	48/d41:HiSilicon-A77
 	48/d42:HiSilicon-A710
 	48/d46:HiSilicon-d46
+	48/d47:HiSilicon-d47
 	00/d02:HiSilicon-1910
 	49:Infineon
 	4d:Motorola/Freescale
@@ -577,6 +580,7 @@ GetARMCore() {
 	4e/003:NVidia Denver 2
 	4e/004:NVidia Carmel
 	4e/010:NVidia Olympus
+	4e/011:NVidia Rigel
 	50:APM
 	50/000:APM X-Gene
 	51:Qualcomm
@@ -652,12 +656,16 @@ GetARMCore() {
 	61/049:Apple Everest M3Max
 	61/050:Apple Sawtooth A17Pro
 	61/051:Apple Everest A17Pro
-	61/052:Apple Efficiency M4
-	61/053:Apple Performance M4
+	61/052:Apple Donan-Efficiency M4
+	61/053:Apple Donan-Performance M4
 	61/054:Apple Efficiency M4Pro
 	61/055:Apple Performance M4Pro
 	61/058:Apple Efficiency M4Max
 	61/059:Apple Performance M4Max
+	61/060:Apple Tahiti-Efficiency A18Pro
+	61/061:Apple Tahiti-Performance A18Pro
+	61/064:Apple Sotra-Performance M5Pro
+	61/065:Apple Sotra-Super M5Pro
 	61/000:Virtualized Apple Silicon
 	00/000:Virtualized Apple Silicon
 	63:ARM China

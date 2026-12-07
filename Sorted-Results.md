@@ -195,6 +195,7 @@
 | [Radxa Zero 3W (RK3566)](results/4L4k.txt) | 1600 MHz | 5.10 | Jammy arm64 | **4000** | 1155 | 750970 | 2400 | 5580 | 5.75 |
 | [Khadas VIM1S (S905Y4)](results/4bbv.txt) | 2000 MHz | 5.4 | Jammy arm64 | **4000** | 1148 | 436540 | 1970 | 7530 | - |
 | [Star64 (JH7110)](results/4tjq.txt) | 1500 MHz | 5.15 | Sid riscv64 | **3970** | 1175 | 24990 | 820 | 770 | - |
+| [TOPST AI-G (TCC7500)](results/i143.txt) | 1450 MHz | 5.10 | Jammy arm64 | **3960** | 1175 | 676700 | 2300 | 10860 | - |
 | [Orange Pi Zero 2W (Allwinner H618)](results/4Hd0.txt) | 1510 MHz | 6.1 | Jammy arm64 | **3920** | 1167 | 705660 | 1510 | 6010 | 6.02 |
 | [x5-Z8300](results/1lgD.txt) | 1420 MHz | 4.9 | Stretch amd64 | **3900** | 950 | 178010 | 2380 | 2380 | 7.81 |
 | [Tronsmart MXIII Plus (S812)](results/3S5U.txt) | 1560 MHz | 5.10 | Buster armhf | **3880** | 1113 | 42570 | 1470 | 3430 | - |
@@ -452,6 +453,7 @@
 | [HummingBoard Pulse i.MX8M Quad](results/27FC.txt) | 1500 MHz | 4.19 | Buster arm64 | 4330 | **1201** | 695540 | 2230 | 9900 | - |
 | [VisionFive V2 (JH7110)](results/4xOY.txt) | 1500 MHz | 6.12 | Noble riscv64 | 4170 | **1199** | 23990 | 860 | 830 | - |
 | [Milk-V Mars CM (JH7110)](results/4K7E.txt) | 1500 MHz | 5.15 | Bookworm riscv64 | 4110 | **1195** | 25070 | 930 | 830 | - |
+| [TOPST AI-G (TCC7500)](results/i143.txt) | 1450 MHz | 5.10 | Jammy arm64 | 3960 | **1175** | 676700 | 2300 | 10860 | - |
 | [Star64 (JH7110)](results/4tjq.txt) | 1500 MHz | 5.15 | Sid riscv64 | 3970 | **1175** | 24990 | 820 | 770 | - |
 | [Orange Pi Zero 2W (Allwinner H618)](results/4Hd0.txt) | 1510 MHz | 6.1 | Jammy arm64 | 3920 | **1167** | 705660 | 1510 | 6010 | 6.02 |
 | [Orange Pi Zero 3 (Allwinner H618)](results/4CPF.txt) | 1510 MHz | 6.1 | Jammy arm64 | 4020 | **1165** | 705330 | 1510 | 6010 | 6.02 |
@@ -679,6 +681,7 @@
 | [Celeron J4105](results/1qal.txt) | 2400/1500 MHz | 4.15 | Bionic amd64 | 9020 | 2290 | **697100** | 5500 | 7410 | 19.07 |
 | [Celeron J4105](results/1qb0.txt) | 2400/1500 MHz | 4.15 | Bionic amd64 | 8960 | 2274 | **697080** | 5620 | 7650 | 19.13 |
 | [HummingBoard Pulse i.MX8M Quad](results/27FC.txt) | 1500 MHz | 4.19 | Buster arm64 | 4330 | 1201 | **695540** | 2230 | 9900 | - |
+| [TOPST AI-G (TCC7500)](results/i143.txt) | 1450 MHz | 5.10 | Jammy arm64 | 3960 | 1175 | **676700** | 2300 | 10860 | - |
 | [Celeron N4100](results/1uTS.txt) | 2300/1100 MHz | 4.15 | Bionic amd64 | 8510 | 2222 | **669350** | 4750 | 5240 | 18.33 |
 | [Khadas VIM1 (Amlogic S905X)](results/4bee.txt) | 1415 MHz | 5.1 | Buster arm64 | 3860 | 1136 | **660160** | 1940 | 5900 | - |
 | [Khadas VIM2 (Amlogic S912)](results/1iJ7.txt) | 1415/1000 MHz | 4.17 | Bionic arm64 | 5450 | 993 | **659600** | 1920 | 5920 | 8.59 |
@@ -970,6 +973,7 @@
 | [NanoPi NEO4 (RK3399)](results/1p3T.txt) | 2000/1500 MHz | 4.19 | Stretch arm64 | 6750 | 1814 | 1139850 | **2370** | 6110 | 8.84 |
 | [Raspberry Pi 4 B (BCM2711)](results/3OBF.txt) | 1800 MHz | 5.10 | Raspberry Pi OS Bullseye arm64 | 5790 | 1769 | 36260 | **2330** | 3120 | 8.74 |
 | [Raspberry Pi 4 B (BCM2711)](results/3N94.txt) | 1800 MHz | 5.10 | Raspberry Pi OS Bullseye | 5940 | 1738 | 77670 | **2310** | 2690 | - |
+| [TOPST AI-G (TCC7500)](results/i143.txt) | 1450 MHz | 5.10 | Jammy arm64 | 3960 | 1175 | 676700 | **2300** | 10860 | - |
 | [ODROID-XU4 (Exynos 5422)](results/3GnC.txt) | 2000/1400 MHz | 5.4 | Focal armhf | 8980 | 1604 | 72020 | **2280** | 4910 | - |
 | [NanoPi NEO4 (RK3399)](results/1oim.txt) | 2000/1500 MHz | 4.4| Stretch arm64 | 6520 | 1718 | 1123190 | **2280** | 4770 | 8.83 |
 | [x5-Z8300](results/4j4o.txt) | 1840 MHz | 5.15 | Jammy amd64 | 4430 | 1368 | 227030 | **2270** | 2380 | 8.84 |
@@ -1141,6 +1145,7 @@
 | [Khadas VIM4 (A311D2)](results/3Wvv.txt) | 2200/1970 MHz | 5.4 | Focal arm64 | 12090 | 2081 | 1253200 | 7810 | **11600** | - |
 | [Intel N100](results/uHzXI7.txt) | 3400 MHz | 6.1 | Jammy amd64 | 14090 | 3910 | 1232550 | 10920 | **11231** | 37.13 |
 | [Lichee Pi 4A (T-Head TH1520)](results/fUCnrY.txt) | 1500 MHz | 5.10 | Bookworm riscv64 | 3880 | 1129 | 33260 | 3290 | **11160** | - |
+| [TOPST AI-G (TCC7500)](results/i143.txt) | 1450 MHz | 5.10 | Jammy arm64 | 3960 | 1175 | 676700 | 2300 | **10860** | - |
 | [Pentium N6005](results/4BtC.txt) | 3300/2000 MHz | 5.15 | Jammy amd64 | 11510 | 3369 | 923550 | 9650 | **10280** | 22.18 |
 | [Telechips TCC8050 (Dolphin 3M)](results/i142.txt) | 1690 MHz | 5.10 | Jammy arm64 | 6620 | 1867 | 956840 | 7050 | **10140** | - |
 | [Raspberry Pi 5 B (BCM2712)](results/8-NK.txt) | 2400 MHz | 6.6 | Bookworm arm64 | 11830 | 3305 | 1368160 | 6025 | **9985** | 15.42 |
@@ -1541,6 +1546,7 @@
 | [NanoPi K2 (Amlogic S905)](results/1iT1.txt) | **1480** MHz| 4.14 | Stretch arm64 | 3850 | 1095 | 50370 | 1660 | 3870 | 4.61 |
 | [Jetson Nano](results/4rLX.txt) | **1480** MHz| 4.9 | Bullseye arm64 | 5260 | 1578 | 531940 | 3730 | 8870 | - |
 | [Atom E3826](results/44pd.txt) | **1460** MHz| 5.18 | Jammy amd64 | 2140 | 1112 | 182190 | 2840 | 2760 | - |
+| [TOPST AI-G (TCC7500)](results/i143.txt) | **1450** MHz| 5.10 | Jammy arm64 | 3960 | 1175 | 676700 | 2300 | 10860 | - |
 | [x5-Z8300](results/1lgD.txt) | **1420** MHz| 4.9 | Stretch amd64 | 3900 | 950 | 178010 | 2380 | 2380 | 7.81 |
 | [Libre Computer AML-S912-PC](results/40cj.txt) | **1415/1000** MHz| 5.15 | Bullseye arm64 | 5980 | 1012 | 659290 | 1650 | 5170 | - |
 | [Khadas VIM2 (Amlogic S912)](results/1iJ7.txt) | **1415/1000** MHz| 4.17 | Bionic arm64 | 5450 | 993 | 659600 | 1920 | 5920 | 8.59 |

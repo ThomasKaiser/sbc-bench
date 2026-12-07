@@ -231,6 +231,7 @@ So do **not** rely on collected numbers unless you carefully read through all th
 | [Tinkerboard (RK3288)](results/3Lir.txt) | 1800 MHz | 4.4 | Buster armhf | 5440 | 1693 | 66300 | 1340 | 3510 | - |
 | [Tinkerboard (RK3288)](results/3X9q.txt) | 1800 MHz | 5.10 | Buster armhf | 5770 | 1713 | 67060 | 1540 | 4110 | - |
 | [TinkerBoard S (RK3288)](results/4vfU.txt) | 1800 MHz | 6.1 | Jammy armhf | 5560 | 1672 | 65800 | 1540 | 4150 | - |
+| [TOPST AI-G (TCC7500)](results/i143.txt) | 1450 MHz | 5.10 | Jammy arm64 | 3960 | 1175 | 676700 | 2300 | 10860 | - |
 | [TRONFY MXQ (Amlogic S805)](results/3MiR.txt) | 1536 MHz | 5.10 | Focal armhf | 3100 | 897 | 29080 | 980 | 2990 | - |
 | [Tronsmart MXIII Plus (S812)](results/3S5U.txt) | 1560 MHz | 5.10 | Buster armhf | 3880 | 1113 | 42570 | 1470 | 3430 | - |
 | [Tronsmart S82 (Amlogic S802)](results/41ML.txt) | 1600 MHz | 5.14 | Focal armhf | 3640 | 1114 | 43150 | 500 | 3200 | - |

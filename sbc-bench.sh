@@ -8303,6 +8303,10 @@ GuessSoCbySignature() {
 			# https://lore.kernel.org/linux-arm-kernel/b99a7196-011e-4f08-83ec-e63a690ab919@linux.microsoft.com/T/
 			echo "Azure Cobalt 100"
 			;;
+		A78r?p?*A78r?p?*A78r?p?*A78r?p?)
+			# Maybe RealTek RTD1501
+			grep -q "rtd1501" <<<"${DTCompatible,,}" && echo "RealTek RTD1501"
+			;;
 	esac
 } # GuessSoCbySignature
 

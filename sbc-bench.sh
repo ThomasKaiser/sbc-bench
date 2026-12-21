@@ -8303,8 +8303,8 @@ GuessSoCbySignature() {
 			# https://lore.kernel.org/linux-arm-kernel/b99a7196-011e-4f08-83ec-e63a690ab919@linux.microsoft.com/T/
 			echo "Azure Cobalt 100"
 			;;
-		A78r?p?*A78r?p?*A78r?p?*A78r?p?)
-			# Maybe RealTek RTD1501
+		A78r1p2*A78r1p2*A78r1p2*A78r1p2)
+			# RealTek RTD1501: 4 x Cortex-A78 / r1p2 / https://browser.geekbench.com/v6/cpu/14959581
 			grep -q "rtd1501" <<<"${DTCompatible,,}" && echo "RealTek RTD1501"
 			;;
 	esac
